@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual Environment
+tf215_sign/
+venv/
+.env
+
+# Data (exclude large files)
+data/raw/
+data/features/
+*.mp4
+*.npy
+*.npz
+
+# Checkpoints (exclude model weights)
+checkpoints/
+*.weights.h5
+*.h5
+*.ckpt
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
